@@ -18,6 +18,7 @@ public class Composter : MonoBehaviour
 
         count++;
         UpdateHUD();
+        GardenEvents.RaiseFruitComposted();
         Destroy(item.gameObject);
     }
 

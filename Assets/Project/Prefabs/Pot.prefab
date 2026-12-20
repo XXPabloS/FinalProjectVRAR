@@ -104,7 +104,7 @@ GameObject:
   - component: {fileID: 2824853709828033797}
   - component: {fileID: 2014589313833430893}
   m_Layer: 0
-  m_Name: Maceta
+  m_Name: Pot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

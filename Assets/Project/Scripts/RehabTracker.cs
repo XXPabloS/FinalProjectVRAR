@@ -17,6 +17,7 @@ public class RehabTracker : MonoBehaviour
     public float baseHeightMeters = 1.65f;
     public float currentDropCm;
     public bool isFlexing;
+    public bool autoCalibrateOnStart = true;
 
     void Start()
     {
@@ -53,5 +54,6 @@ public class RehabTracker : MonoBehaviour
     {
         if (userHead == null) return;
         baseHeightMeters = userHead.position.y;
+        GardenEvents.RaiseCalibrationCompleted();
     }
 }

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a44031c1bcfcb3e4d91d0ef7e20ae901, type: 3}
+  m_Name: 0 Calibration
+  m_EditorClassIdentifier: Assembly-CSharp::TutorialStep
+  instruction: Sit or stand comfortably, look ahead and press A to set your starting
+    height.
+  hint: 
+  completionTrigger: 0
+  completionClip: {fileID: 0}

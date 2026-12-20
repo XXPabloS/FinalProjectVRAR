@@ -19,7 +19,7 @@ GameObject:
   - component: {fileID: 7146527779197622770}
   - component: {fileID: 3099595731608802181}
   m_Layer: 0
-  m_Name: Regadera
+  m_Name: Watering Can
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

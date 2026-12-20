@@ -41,6 +41,7 @@ public class GardenPot : MonoBehaviour
         Destroy(seed);
         sprout.SetActive(true);
         state = PotState.Sprout;
+        GardenEvents.RaiseSeedPlanted();
     }
 
     void GrowApple()
@@ -48,5 +49,6 @@ public class GardenPot : MonoBehaviour
         sprout.SetActive(false);
         apple.SetActive(true);
         state = PotState.Fruit;
+        GardenEvents.RaiseFruitGrown();
     }
 }
