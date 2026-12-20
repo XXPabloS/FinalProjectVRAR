@@ -8,6 +8,10 @@ public class GardenPot : MonoBehaviour
     [SerializeField] GameObject apple;
     [SerializeField] int WaterDrops = 25;
 
+    int RequiredDrops => PhysioSettingsStore.Instance != null
+        ? PhysioSettingsStore.Instance.Current.waterDropsToGrow
+        : WaterDrops;
+
     PotState state = PotState.Empty;
     int drops = 0;
 
@@ -33,7 +37,7 @@ public class GardenPot : MonoBehaviour
         if (other.GetComponentInParent<WateringCan>() == null) return;
 
         ++drops;
-        if (drops >= WaterDrops) GrowApple();
+        if (drops >= RequiredDrops) GrowApple();
     }
 
     void Plant(GameObject seed)

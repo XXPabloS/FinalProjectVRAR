@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a44031c1bcfcb3e4d91d0ef7e20ae901, type: 3}
   m_Name: 0 Calibration
   m_EditorClassIdentifier: Assembly-CSharp::TutorialStep
-  instruction: Sit or stand comfortably, look ahead and press A to set your starting
-    height.
+  instruction: 'Sit or stand comfortably, look at the Physio Menu, and adjust the
+    necessary parameters. '
   hint: 
   completionTrigger: 0
   completionClip: {fileID: 0}

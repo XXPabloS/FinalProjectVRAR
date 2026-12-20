@@ -17,12 +17,24 @@ public class RehabTracker : MonoBehaviour
     public float baseHeightMeters = 1.65f;
     public float currentDropCm;
     public bool isFlexing;
-    public bool autoCalibrateOnStart = true;
+
+    public bool autoCalibrateOnStart = false;
+
+    void OnEnable()
+    {
+        if (PhysioSettingsStore.Instance != null) PhysioSettingsStore.Instance.Changed += ApplySettings;
+    }
+
+    void OnDisable()
+    {
+        if (PhysioSettingsStore.Instance != null) PhysioSettingsStore.Instance.Changed -= ApplySettings;
+    }
 
     void Start()
     {
-        // Auto-calibrate after half a second so tracking initializes cleanly
-        Invoke(nameof(CalibrateBaseHeight), 0.5f);
+        if (PhysioSettingsStore.Instance != null) ApplySettings(PhysioSettingsStore.Instance.Current);
+
+        if (autoCalibrateOnStart) Invoke(nameof(CalibrateBaseHeight), 0.5f);
     }
 
     void Update()
@@ -47,6 +59,11 @@ public class RehabTracker : MonoBehaviour
                                $"Drop: {currentDropCm:F1} cm (Target: {flexionThresholdCm} cm)\n" +
                                $"Status: {status}";
         }
+    }
+
+    void ApplySettings(PhysioSettings settings)
+    {
+        flexionThresholdCm = settings.flexionThresholdCm;
     }
 
     // Public method to be called from a UI button or session start

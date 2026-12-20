@@ -7,17 +7,17 @@ public class TutorialManager : MonoBehaviour
     [SerializeField] TutorialStep[] steps;
     [SerializeField] bool autoStart = true;
 
-    [Header ("Timing")]
+    [Header("Timing")]
     [SerializeField] float advanceDelay = 1.5f;
     [SerializeField] float idleHintDelay = 20f;
 
-    [Header ("Audio")]
+    [Header("Audio")]
     [SerializeField] AudioSource audioSource;
     [SerializeField] AudioClip defaultCompleteClip;
 
-    public event Action <TutorialStep, int, int> StepStarted;
-    public event Action <TutorialStep> StepCompleted;
-    public event Action <TutorialStep> HintShown;
+    public event Action<TutorialStep, int, int> StepStarted;
+    public event Action<TutorialStep> StepCompleted;
+    public event Action<TutorialStep> HintShown;
     public event Action HintHidden;
     public event Action Finished;
 
@@ -78,7 +78,7 @@ public class TutorialManager : MonoBehaviour
     void OnCalibrated() => Notify(TutorialTrigger.CalibrationCompleted);
     void OnSeedPlanted() => Notify(TutorialTrigger.SeedPlanted);
     void OnFruitGrown() => Notify(TutorialTrigger.FruitGrown);
-    void OnFruitComposted() => Notify(TutorialTrigger.FruitComposted); 
+    void OnFruitComposted() => Notify(TutorialTrigger.FruitComposted);
     void OnItemReleased(GardenItemType type) => RegisterActivity();
 
     void OnItemGrabbed(GardenItemType type)

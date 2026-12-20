@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a44031c1bcfcb3e4d91d0ef7e20ae901, type: 3}
   m_Name: 1 Plant
   m_EditorClassIdentifier: Assembly-CSharp::TutorialStep
-  instruction: Grab the seed from the table.
+  instruction: Grab the seed from the ground.
   hint: 
   completionTrigger: 1
   completionClip: {fileID: 0}
