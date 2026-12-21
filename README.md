@@ -7,7 +7,7 @@
 **Subject:** Realitat Virtual i Augmentada (Pràctica 3 - Repte d'Empresa: VRainhax)  
 **Unity Version:** `6000.4.9f1` (URP + OpenXR + Meta XR All-in-One SDK)  
 **GitHub Repository:** [Final Project VR AR](https://github.com/XXPabloS/FinalProjectVRAR)  
-**Gameplay Video (Milestone 2):** [Watch Demo Video]([https://r.mtdv.me/watch?v=RijL5975J-](https://youtu.be/gd1eyUSk1KQ))
+**Gameplay Video (Milestone 2):** [Watch Prototype Video](https://youtu.be/gd1eyUSk1KQ)
 
 ---
 
